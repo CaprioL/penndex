@@ -23,14 +23,14 @@ Penndex è un raccoglitore in stile Pokédex per chi colleziona le penne cancell
 
 ## Cosa puoi fare
 
-- **Sfogliare il catalogo:** 29 penne, ognuna con numero, nome, animale, frase e descrizione. Comprende le penne in vendita e alcune fuori produzione.
+- **Sfogliare il catalogo:** 31 voci tra penne singole e set, con numero, nome e descrizione. Comprende anche alcune penne fuori produzione.
 - **Segnare quelle che hai** con un tocco, dalla griglia o dalla scheda della penna.
 - **Salvare un ricordo** per ogni penna: dove l’hai presa, quando, colore dell’inchiostro e note.
 - **Rileggere il diario “Ricordi”**, con le penne raggruppate per mese e i posti dove le hai trovate.
 - **Cercare, filtrare e ordinare:** per nome, animale, frase, negozio o note; tutte, solo le tue o solo quelle che mancano.
 - **Aggiungere una foto** della tua penna al posto dell’illustrazione.
 - **Aggiungere penne nuove** (uscite recenti, edizioni limitate) direttamente dal sito.
-- **Andare a comprare quella che manca:** le penne in vendita hanno un link a legami.com nella loro scheda.
+- **Andare a comprare quella che manca:** le schede con un prodotto associato rimandano a legami.com.
 - **Usare il tema scuro.**
 - **Fare un backup** della collezione in un file `.json` e ripristinarlo su un altro dispositivo.
 
